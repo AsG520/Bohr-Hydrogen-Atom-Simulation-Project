@@ -46,6 +46,6 @@ https://github.com/user-attachments/assets/25e84a63-4070-45f8-9c80-77277c14deff
   3) Run the program: "java HydrogenAtomSimulation".
 
 ## Video Details for Simulation 
-I plan to make a YouTube video that will showcase the history behind the Bohr-Rutherford diagram, more deep explanation of how I programmed the project, and share general chemistry knowledge relating to the topic. This video will help give me a reflection on what I learned and for others who are interested in this particular subject and simulation :D.
+I plan to make a YouTube video that will showcase the Schrodinger equation and explain why the Hydrogen atom everyone learns is useless and not accurate compared to the quantum model. I will share general chemistry and physics knowledge relating to the simple Bohr-Rutherford Hydrogen atom. This video will help give me a reflection on what I learned and for others who are interested in this particular subject and simulation :D.
 
-Video Link of Simulating a Bohr-Rutherford Hydrogen Atom in Java (YouTube) - [2026-09-05!].
+Video Link of What is the Schrodinger Equation? (YouTube) - [2027-01-10!].
